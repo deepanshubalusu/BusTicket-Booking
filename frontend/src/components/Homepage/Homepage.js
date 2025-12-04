@@ -9,9 +9,9 @@ export default function Homepage({ history }) {
     return (
         <div className='container maint-cnt'>
             <div className="header-nav">
-                <span className="mytext1"> Unique Travels </span>
+                <span className="mytext1"> GoWay Travels </span>
             </div>
-            
+
             <div className="">
             </div>
 
