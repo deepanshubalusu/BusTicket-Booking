@@ -1,0 +1,21 @@
+# Node modules (React frontend + backend)
+node_modules/
+
+# Build folders
+build/
+dist/
+
+# Environment files
+.env
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Python caches (if any)
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
